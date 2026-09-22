@@ -1,9 +1,9 @@
 export const siteConfig = {
-  name: "Converte+",
+  name: "Avance+",
   tagline: "Agência de Tráfego Pago e Branding",
   description: "Clientes chegando todos os dias sem depender de indicação. Estruturamos sua presença digital e executamos tráfego de alta conversão.",
-  whatsappNumber: "5521973403029", // Official Converte+ WhatsApp Phone Number (+55 21 97340-3029)
-  googleSheetWebhookUrl: "https://script.google.com/macros/s/AKfycbxyE0PbIuvfRPeGqVkTVZl_uo84mUcj0a0SyvQBA5DlRdTnkKx7w9JSb1XCVp72FlhZ/exec", // URL do Webhook do Google Apps Script da Converte+
+  whatsappNumber: "5521973403029", // Official Avance+ WhatsApp Phone Number (+55 21 97340-3029)
+  googleSheetWebhookUrl: "https://script.google.com/macros/s/AKfycbxyE0PbIuvfRPeGqVkTVZl_uo84mUcj0a0SyvQBA5DlRdTnkKx7w9JSb1XCVp72FlhZ/exec", // URL do Webhook do Google Apps Script da Avance+
   
   // Faixa de Prova (Colada ao Hero)
   proofBadges: [
@@ -13,7 +13,7 @@ export const siteConfig = {
     { title: "Google & Meta Ads", subtitle: "Estratégia multicanal validada" }
   ],
 
-  // 4 Pilares do Método Converte+ (Autoridade antes do tráfego)
+  // 4 Pilares do Método Avance+ (Autoridade antes do tráfego)
   methodThesis: "A maioria das agências começa gastando seu dinheiro em anúncio. A gente arruma a base primeiro — posicionamento, comunicação e presença — porque anúncio em cima de base fraca queima verba. Quando o tráfego entra, ele encontra uma marca pronta para converter.",
   pillars: [
     {
@@ -120,7 +120,7 @@ export const siteConfig = {
 
   // Seção Nova: Consultoria de Imagem
   imageConsulting: {
-    kicker: "DIFERENCIAL CONVERTE+",
+    kicker: "DIFERENCIAL AVANCE+",
     title: "A sua marca vende mais quando você aparece.",
     description: "Anúncio com rosto converte mais do que anúncio genérico — mas a maioria dos profissionais trava na hora de gravar. Por isso a consultoria de imagem faz parte do processo: a gente prepara você para aparecer com segurança e naturalidade nos anúncios da sua marca.",
     pillars: [
@@ -293,7 +293,7 @@ export const siteConfig = {
     },
     {
       question: "Já tenho alguém cuidando do meu marketing. Faz sentido conversar?",
-      answer: "Sim. Muitas empresas possuem equipe interna ou freelancer focado apenas em postagens orgânicas. A Converte+ atua especificamente na engenharia de tráfego pago, páginas de alta conversão e medição ponta a ponta, podendo complementar ou potencializar o trabalho existente."
+      answer: "Sim. Muitas empresas possuem equipe interna ou freelancer focado apenas em postagens orgânicas. A Avance+ atua especificamente na engenharia de tráfego pago, páginas de alta conversão e medição ponta a ponta, podendo complementar ou potencializar o trabalho existente."
     },
     {
       question: "As contas de anúncios e a página ficam no meu nome?",

@@ -23,7 +23,7 @@ export default function DifferencesSection({ onOpenICP }) {
             </div>
 
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
-              Por que a Converte+ é <span className="text-gradient-brand">diferente de outras agências?</span>
+              Por que a Avance+ é <span className="text-gradient-brand">diferente de outras agências?</span>
             </h2>
 
             <p className="text-gray-300 text-sm leading-relaxed">

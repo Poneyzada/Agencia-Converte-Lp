@@ -21,7 +21,7 @@ class ErrorBoundary extends Component {
     if (this.state.hasError) {
       return (
         <div style={{ padding: '24px', color: '#fff', backgroundColor: '#111216', minHeight: '100vh', fontFamily: 'sans-serif' }}>
-          <h2 style={{ color: '#ff5823', fontSize: '20px' }}>Converte+</h2>
+          <h2 style={{ color: '#ff5823', fontSize: '20px' }}>Avance+</h2>
           <p style={{ marginTop: '12px', fontSize: '14px', color: '#ccc' }}>
             Recarregando a página com versão otimizada...
           </p>

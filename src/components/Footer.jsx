@@ -21,7 +21,7 @@ export default function Footer({ onOpenCRM }) {
                 </div>
               </div>
               <span className="font-extrabold text-xl text-white">
-                Converte<span className="text-[#ff5823]">+</span>
+                Avance<span className="text-[#ff5823]">+</span>
               </span>
             </div>
 
@@ -39,7 +39,7 @@ export default function Footer({ onOpenCRM }) {
           <div className="md:col-span-3 space-y-3">
             <h4 className="text-xs font-bold text-white uppercase tracking-wider">Navegação</h4>
             <ul className="space-y-2 text-xs">
-              <li><a href="#metodo" className="hover:text-[#ff5823] transition-colors">Método Converte+</a></li>
+              <li><a href="#metodo" className="hover:text-[#ff5823] transition-colors">Método Avance+</a></li>
               <li><a href="#para-voce" className="hover:text-[#ff5823] transition-colors">Para Quem É</a></li>
               <li><a href="#planos" className="hover:text-[#ff5823] transition-colors">Planos</a></li>
               <li><a href="#equipe" className="hover:text-[#ff5823] transition-colors">Quem Somos</a></li>
@@ -49,7 +49,7 @@ export default function Footer({ onOpenCRM }) {
 
           {/* Guarantee / Legal */}
           <div className="md:col-span-4 space-y-3">
-            <h4 className="text-xs font-bold text-white uppercase tracking-wider">Compromisso Converte+</h4>
+            <h4 className="text-xs font-bold text-white uppercase tracking-wider">Compromisso Avance+</h4>
             <p className="text-xs text-gray-400 leading-relaxed">
               Trabalhamos sem pacotes engessados e sem promessas irrealistas. Previsibilidade é um processo contínuo construído com técnica, testes e otimização.
             </p>
@@ -64,7 +64,7 @@ export default function Footer({ onOpenCRM }) {
         {/* Bottom Bar with Discreet Admin CRM Link right next to Copyright */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <div className="flex items-center gap-3">
-            <p>© {new Date().getFullYear()} Converte+ Agência de Performance. Todos os direitos reservados.</p>
+            <p>© {new Date().getFullYear()} Avance+ Agência de Performance. Todos os direitos reservados.</p>
             
             {/* Discreet Admin CRM Access Button */}
             <button

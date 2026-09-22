@@ -65,7 +65,7 @@ export default function AdminCRMModal({ isOpen, onClose }) {
   const [scriptCopied, setScriptCopied] = useState(false);
 
   // Official Admin Passwords for agency owners
-  const VALID_PASSWORDS = ['converteMAIS123', 'coverteMAIS123'];
+  const VALID_PASSWORDS = ['avanceMAIS123', 'avance123', 'converteMAIS123', 'coverteMAIS123'];
 
   useEffect(() => {
     const loadLeads = () => {
@@ -227,7 +227,7 @@ export default function AdminCRMModal({ isOpen, onClose }) {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.setAttribute('download', `CRM_Converte_Leads_${new Date().toISOString().slice(0, 10)}.csv`);
+    link.setAttribute('download', `CRM_Avance_Leads_${new Date().toISOString().slice(0, 10)}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -397,7 +397,7 @@ export default function AdminCRMModal({ isOpen, onClose }) {
             </div>
             <div>
               <h2 className="text-base sm:text-lg font-extrabold text-white tracking-tight flex items-center gap-2">
-                <span>Painel CRM Converte+</span>
+                <span>Painel CRM Avance+</span>
                 <span className="px-2.5 py-0.5 rounded-full bg-orange-500/20 text-orange-400 text-[10px] uppercase font-mono font-bold">
                   PRO DASHBOARD
                 </span>
@@ -477,7 +477,7 @@ export default function AdminCRMModal({ isOpen, onClose }) {
               <div className="space-y-2">
                 <h3 className="text-xl font-bold text-white">Acesso Restrito da Diretoria</h3>
                 <p className="text-xs text-gray-400 max-w-sm mx-auto leading-relaxed">
-                  Esta área é exclusiva para os fundadores da Converte+. Digite a senha de acesso para visualizar o CRM.
+                  Esta área é exclusiva para os fundadores da Avance+. Digite a senha de acesso para visualizar o CRM.
                 </p>
               </div>
 

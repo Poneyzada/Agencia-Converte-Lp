@@ -40,7 +40,7 @@ export default function Header({ onOpenICP }) {
               </div>
             </div>
             <span className="font-extrabold text-lg md:text-xl text-white tracking-tight">
-              Converte<span className="text-[#ff5823]">+</span>
+              Avance<span className="text-[#ff5823]">+</span>
             </span>
           </a>
 

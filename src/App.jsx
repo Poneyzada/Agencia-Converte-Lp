@@ -42,10 +42,10 @@ export default function App() {
         {/* 3. Faixa de Prova (Colada ao Hero com 4 selos de transparência) */}
         <ProofBar />
 
-        {/* 4. Método Converte+ (Autoridade antes do tráfego - 4 colunas estáticas) */}
+        {/* 4. Método Avance+ (Autoridade antes do tráfego - 4 colunas estáticas) */}
         <MethodSection onOpenICP={handleOpenICP} />
 
-        {/* 5. Para quem é a Converte+? (Perfil de cliente) */}
+        {/* 5. Para quem é a Avance+? (Perfil de cliente) */}
         <FitSection onOpenICP={handleOpenICP} />
 
         {/* 6. O Diagnóstico (O primeiro passo é sem risco) */}
@@ -54,7 +54,7 @@ export default function App() {
         {/* 7. Prova (Cards de Cases de Negócio Nomeados) */}
         <CasesSection onOpenICP={handleOpenICP} />
 
-        {/* 8. Nova Seção: Consultoria de Imagem (Diferencial Converte+ antes dos Planos) */}
+        {/* 8. Nova Seção: Consultoria de Imagem (Diferencial Avance+ antes dos Planos) */}
         <ImageConsultingSection onOpenICP={handleOpenICP} />
 
         {/* 9. Planos (Base, Autoridade, Escala - com destaque nos botões de entregáveis) */}

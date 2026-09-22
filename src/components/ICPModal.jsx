@@ -155,7 +155,7 @@ export default function ICPModal({ isOpen, onClose, whatsappNumber }) {
   };
 
   const generateWhatsAppMessage = () => {
-    const text = `*Olá! Gostaria de receber meu Diagnóstico Converte+!*
+    const text = `*Olá! Gostaria de receber meu Diagnóstico Avance+!*
 
 *Resumo das minhas respostas:*
 • *Momento Atual:* ${answers.momento}
@@ -227,7 +227,7 @@ export default function ICPModal({ isOpen, onClose, whatsappNumber }) {
             </div>
             <div>
               <h3 className="font-extrabold text-sm sm:text-base text-white tracking-tight">
-                Diagnóstico Converte+
+                Diagnóstico Avance+
               </h3>
               <span className="text-[10px] text-gray-400 font-mono">
                 {currentStep <= 3 ? `Etapa ${currentStep} de 3` : 'Diagnóstico Pronto'}
