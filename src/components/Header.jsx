@@ -66,14 +66,13 @@ export default function Header({ onOpenICP }) {
             <span>Agendar diagnóstico</span>
           </a>
 
-          <a
-            href={`https://wa.me/${cleanPhone(siteConfig.whatsappNumber)}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center justify-center min-h-[42px] px-4 py-2 border border-[#C9CDD6]/50 hover:border-[#FF5823] text-white hover:text-[#FF5823] rounded-lg text-xs sm:text-sm font-semibold transition-colors"
+          <button
+            type="button"
+            onClick={onOpenICP}
+            className="hidden sm:inline-flex items-center justify-center min-h-[42px] px-4 py-2 border border-[#C9CDD6]/50 hover:border-[#FF5823] text-white hover:text-[#FF5823] rounded-lg text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
           >
             <span>WhatsApp</span>
-          </a>
+          </button>
 
           {/* Mobile Menu Button */}
           <button
@@ -101,15 +100,17 @@ export default function Header({ onOpenICP }) {
                 {link.name}
               </a>
             ))}
-            <a
-              href={`https://wa.me/${cleanPhone(siteConfig.whatsappNumber)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#FF5823] py-1 text-sm font-bold flex items-center gap-1"
+            <button
+              type="button"
+              onClick={() => {
+                setMobileMenuOpen(false);
+                onOpenICP();
+              }}
+              className="text-[#FF5823] py-1 text-sm font-bold flex items-center gap-1 text-left cursor-pointer"
             >
               <span>Falar no WhatsApp</span>
               <ArrowRight className="w-4 h-4" />
-            </a>
+            </button>
           </nav>
         </div>
       )}
