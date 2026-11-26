@@ -79,72 +79,80 @@ export default function CasesSection() {
         {/* Current Case Details */}
         <div className="flex flex-col gap-6" role="tabpanel">
           
-          {/* Before & After Images Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            
-            {/* Antes */}
-            <div className="flex flex-col gap-2">
-              <span className="text-xs font-semibold tracking-[0.14em] uppercase text-[#A3ABBD]">
-                {curCase.labelA}
-              </span>
-              <div 
-                onClick={() => imgA && setSelectedZoomImg(imgA)}
-                className="relative rounded-2xl overflow-hidden border border-dashed border-[#2A3A60] bg-[#0A1222] group cursor-pointer aspect-[16/9] flex items-center justify-center"
-              >
-                {imgA ? (
-                  <>
-                    <img 
-                      src={imgA} 
-                      alt={curCase.imgAAlt} 
-                      className="w-full h-full object-cover object-top opacity-90 group-hover:opacity-100 transition-opacity"
-                    />
-                    <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent flex items-center justify-center transition-colors">
-                      <div className="px-3 py-1.5 rounded-full bg-black/70 text-white text-xs font-medium flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
-                        <Eye className="w-3.5 h-3.5 text-[#FF5823]" />
-                        <span>Ver ampliado</span>
-                      </div>
+          {/* Images Showcase: 2-Column Antes/Depois OR Single Centered Print */}
+          {imgA && imgD ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              
+              {/* Antes */}
+              <div className="flex flex-col gap-2">
+                <span className="text-xs font-semibold tracking-[0.14em] uppercase text-[#A3ABBD]">
+                  {curCase.labelA}
+                </span>
+                <div 
+                  onClick={() => setSelectedZoomImg(imgA)}
+                  className="relative rounded-2xl overflow-hidden border border-dashed border-[#2A3A60] bg-[#0A1222] group cursor-pointer aspect-[16/9] flex items-center justify-center"
+                >
+                  <img 
+                    src={imgA} 
+                    alt={curCase.imgAAlt} 
+                    className="w-full h-full object-cover object-top opacity-90 group-hover:opacity-100 transition-opacity"
+                  />
+                  <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent flex items-center justify-center transition-colors">
+                    <div className="px-3 py-1.5 rounded-full bg-black/70 text-white text-xs font-medium flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
+                      <Eye className="w-3.5 h-3.5 text-[#FF5823]" />
+                      <span>Ver ampliado</span>
                     </div>
-                  </>
-                ) : (
-                  <div className="p-4 text-center text-xs text-[#7C869C]">
-                    [PRINT ANTES · {curCase.name}]
                   </div>
-                )}
+                </div>
               </div>
-            </div>
 
-            {/* Depois */}
-            <div className="flex flex-col gap-2">
+              {/* Depois */}
+              <div className="flex flex-col gap-2">
+                <span className="text-xs font-semibold tracking-[0.14em] uppercase text-[#FF5823]">
+                  {curCase.labelD}
+                </span>
+                <div 
+                  onClick={() => setSelectedZoomImg(imgD)}
+                  className="relative rounded-2xl overflow-hidden border-[1.5px] border-[#FF5823] bg-[#0A1222] shadow-[0_0_50px_-15px_rgba(255,88,35,0.45)] group cursor-pointer aspect-[16/9] flex items-center justify-center"
+                >
+                  <img 
+                    src={imgD} 
+                    alt={curCase.imgDAlt} 
+                    className="w-full h-full object-cover object-top"
+                  />
+                  <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent flex items-center justify-center transition-colors">
+                    <div className="px-3 py-1.5 rounded-full bg-black/75 text-white text-xs font-bold flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
+                      <Eye className="w-3.5 h-3.5 text-[#FF5823]" />
+                      <span>Ver ampliado</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          ) : imgD ? (
+            <div className="flex flex-col items-center gap-2.5">
               <span className="text-xs font-semibold tracking-[0.14em] uppercase text-[#FF5823]">
                 {curCase.labelD}
               </span>
               <div 
-                onClick={() => imgD && setSelectedZoomImg(imgD)}
-                className="relative rounded-2xl overflow-hidden border-[1.5px] border-[#FF5823] bg-[#0A1222] shadow-[0_0_50px_-15px_rgba(255,88,35,0.45)] group cursor-pointer aspect-[16/9] flex items-center justify-center"
+                onClick={() => setSelectedZoomImg(imgD)}
+                className="relative w-full max-w-sm rounded-2xl overflow-hidden border-[1.5px] border-[#FF5823] bg-[#0A1222] shadow-[0_0_50px_-15px_rgba(255,88,35,0.45)] group cursor-pointer"
               >
-                {imgD ? (
-                  <>
-                    <img 
-                      src={imgD} 
-                      alt={curCase.imgDAlt} 
-                      className="w-full h-full object-cover object-top"
-                    />
-                    <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent flex items-center justify-center transition-colors">
-                      <div className="px-3 py-1.5 rounded-full bg-black/75 text-white text-xs font-bold flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
-                        <Eye className="w-3.5 h-3.5 text-[#FF5823]" />
-                        <span>Ver ampliado</span>
-                      </div>
-                    </div>
-                  </>
-                ) : (
-                  <div className="p-4 text-center text-xs text-[#7C869C]">
-                    [PRINT DEPOIS · {curCase.name}]
+                <img 
+                  src={imgD} 
+                  alt={curCase.imgDAlt} 
+                  className="w-full h-auto max-h-[520px] object-contain mx-auto"
+                />
+                <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent flex items-center justify-center transition-colors">
+                  <div className="px-3 py-1.5 rounded-full bg-black/75 text-white text-xs font-bold flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
+                    <Eye className="w-3.5 h-3.5 text-[#FF5823]" />
+                    <span>Ver ampliado</span>
                   </div>
-                )}
+                </div>
               </div>
             </div>
-
-          </div>
+          ) : null}
 
           {/* Big Highlight Box */}
           <div className="flex flex-wrap items-center gap-4 sm:gap-8 rounded-2xl p-5 sm:p-7 bg-gradient-to-b from-[#121D36] to-[#0B1426] border border-[#22304F]">
