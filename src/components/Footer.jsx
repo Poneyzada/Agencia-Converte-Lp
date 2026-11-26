@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Shield, Lock, Plus } from 'lucide-react';
+import { ArrowUp, Lock } from 'lucide-react';
 
 export default function Footer({ onOpenCRM }) {
   const scrollToTop = () => {
@@ -7,82 +7,46 @@ export default function Footer({ onOpenCRM }) {
   };
 
   return (
-    <footer className="bg-[#0b0c0f] border-t border-white/10 pt-16 pb-12 text-gray-400 text-sm relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <footer className="relative bg-[#03070F] border-t border-[#141E33] pt-14 pb-28 text-white">
+      <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-7">
         
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
-          
-          {/* Brand Col */}
-          <div className="md:col-span-5 space-y-4">
-            <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-[#ff5823] to-[#ff7a4a] p-[1px]">
-                <div className="w-full h-full bg-[#171920] rounded-[10px] flex items-center justify-center">
-                  <Plus className="w-5 h-5 text-[#ff5823] stroke-[3]" />
-                </div>
-              </div>
-              <span className="font-extrabold text-xl text-white">
-                Avance<span className="text-[#ff5823]">+</span>
-              </span>
-            </div>
-
-            <p className="text-xs text-gray-400 leading-relaxed max-w-sm">
-              Agência de Tráfego Pago e Branding com foco em performance previsível. Estruturação da base digital, Meta Ads, Google Ads e posicionamento de marca.
-            </p>
-
-            <div className="flex items-center gap-2 text-xs text-[#ff5823]">
-              <Shield className="w-4 h-4" />
-              <span>Transparência total. Suas contas são 100% suas.</span>
-            </div>
-          </div>
-
-          {/* Quick Links */}
-          <div className="md:col-span-3 space-y-3">
-            <h4 className="text-xs font-bold text-white uppercase tracking-wider">Navegação</h4>
-            <ul className="space-y-2 text-xs">
-              <li><a href="#metodo" className="hover:text-[#ff5823] transition-colors">Método Avance+</a></li>
-              <li><a href="#para-voce" className="hover:text-[#ff5823] transition-colors">Para Quem É</a></li>
-              <li><a href="#planos" className="hover:text-[#ff5823] transition-colors">Planos</a></li>
-              <li><a href="#equipe" className="hover:text-[#ff5823] transition-colors">Quem Somos</a></li>
-              <li><a href="#faq" className="hover:text-[#ff5823] transition-colors">Dúvidas Frequentes</a></li>
-            </ul>
-          </div>
-
-          {/* Guarantee / Legal */}
-          <div className="md:col-span-4 space-y-3">
-            <h4 className="text-xs font-bold text-white uppercase tracking-wider">Compromisso Avance+</h4>
-            <p className="text-xs text-gray-400 leading-relaxed">
-              Trabalhamos sem pacotes engessados e sem promessas irrealistas. Previsibilidade é um processo contínuo construído com técnica, testes e otimização.
-            </p>
-            <div className="pt-2 flex items-center gap-2 text-xs text-gray-300">
-              <Lock className="w-3.5 h-3.5 text-[#ff5823]" />
-              <span>Ambiente de alta segurança e proteção de dados.</span>
-            </div>
-          </div>
-
+        {/* Giant Monogram Typography */}
+        <div className="inline-flex items-baseline font-black text-5xl sm:text-7xl lg:text-[110px] leading-none tracking-tight select-none">
+          <svg 
+            viewBox="44 30 71 67" 
+            aria-hidden="true" 
+            className="w-10 h-10 sm:w-16 sm:h-16 lg:w-24 lg:h-24 mr-2 sm:mr-3 fill-white"
+          >
+            <path d="M78 30H82L115 97H94L70 45Z M65 55L69 57L50 97H44Z" />
+          </svg>
+          <span>VANCE</span>
+          <span className="text-[#FF5823]">+</span>
         </div>
 
-        {/* Bottom Bar with Discreet Admin CRM Link right next to Copyright */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+        {/* Info & Copyright Bar */}
+        <div className="flex flex-wrap items-center justify-between gap-4 text-xs sm:text-sm text-[#7C869C] border-t border-[#141E33] pt-5">
+          <span>Agência de performance, tráfego pago e branding</span>
+          
           <div className="flex items-center gap-3">
-            <p>© {new Date().getFullYear()} Avance+ Agência de Performance. Todos os direitos reservados.</p>
+            <span>© {new Date().getFullYear()} Avance+. Todos os direitos reservados.</span>
             
-            {/* Discreet Admin CRM Access Button */}
+            {/* Discreet Admin CRM Access */}
             <button
               onClick={onOpenCRM}
-              className="inline-flex items-center gap-1 text-[11px] text-gray-500 hover:text-[#ff5823] transition-colors px-2 py-0.5 rounded bg-white/5 border border-white/10 cursor-pointer"
+              className="inline-flex items-center gap-1 text-[11px] text-gray-500 hover:text-[#FF5823] transition-colors px-2 py-0.5 rounded bg-white/5 border border-white/10 cursor-pointer"
               title="Área Administrativa de Leads (CRM)"
             >
-              <Lock className="w-3 h-3 text-[#ff5823]" />
+              <Lock className="w-3 h-3 text-[#FF5823]" />
               <span>Painel CRM</span>
             </button>
           </div>
 
           <button
             onClick={scrollToTop}
-            className="p-2.5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 text-gray-300 hover:text-white transition-all flex items-center gap-2 cursor-pointer"
+            className="p-2 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 text-[#C9CDD6] hover:text-white transition-all flex items-center gap-1.5 cursor-pointer ml-auto sm:ml-0"
           >
-            <span>Voltar ao topo</span>
-            <ArrowUp className="w-4 h-4" />
+            <span>Topo</span>
+            <ArrowUp className="w-3.5 h-3.5" />
           </button>
         </div>
 

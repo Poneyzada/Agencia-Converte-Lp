@@ -1,18 +1,15 @@
 import React, { useState } from 'react';
+import TopNoticeBar from './components/TopNoticeBar';
 import Header from './components/Header';
 import HeroSection from './components/HeroSection';
-import ProofBar from './components/ProofBar';
-import MethodSection from './components/MethodSection';
-import FitSection from './components/FitSection';
-import DiagnosticOverviewSection from './components/DiagnosticOverviewSection';
 import CasesSection from './components/CasesSection';
-import ImageConsultingSection from './components/ImageConsultingSection';
-import PlansSection from './components/PlansSection';
+import MethodSection from './components/MethodSection';
+import ProcessSection from './components/ProcessSection';
+import FitSection from './components/FitSection';
+import DiagnosticFormSection from './components/DiagnosticFormSection';
 import FoundersSection from './components/FoundersSection';
-import FAQSection from './components/FAQSection';
-import LearnSection from './components/LearnSection';
 import Footer from './components/Footer';
-import MobileStickyCTA from './components/MobileStickyCTA';
+import StickyBottomBar from './components/StickyBottomBar';
 import ICPModal from './components/ICPModal';
 import AdminCRMModal from './components/AdminCRMModal';
 import { siteConfig } from './config/siteConfig';
@@ -29,61 +26,52 @@ export default function App() {
   const handleCloseCRM = () => setCrmModalOpen(false);
 
   return (
-    <div className="min-h-screen bg-[#111216] text-gray-100 flex flex-col font-sans selection:bg-orange-500 selection:text-white">
+    <div className="min-h-screen bg-[#060B16] text-white flex flex-col font-sans selection:bg-[#FF5823] selection:text-white pb-14">
       
-      {/* 1. Header Navbar */}
+      {/* 1. Aviso do Topo */}
+      <TopNoticeBar />
+
+      {/* 2. Header Navbar */}
       <Header onOpenICP={handleOpenICP} />
 
-      {/* Main Page Sections na ordem oficial do Roteiro de Alterações 24/Ago/2026 */}
+      {/* Main Page Sections — Estrutura G4 Autoridade Antes do Tráfego */}
       <main className="flex-grow">
-        {/* 2. Hero Section (Grid 60/40 com Órbita 3D à direita & Efeito Studio Light da 21st.dev) */}
+        {/* 3. Hero Section */}
         <HeroSection onOpenICP={handleOpenICP} />
 
-        {/* 3. Faixa de Prova (Colada ao Hero com 4 selos de transparência) */}
-        <ProofBar />
+        {/* 4. Resultados do Método (Cases com abas e antes/depois reais) */}
+        <CasesSection />
 
-        {/* 4. Método Avance+ (Autoridade antes do tráfego - 4 colunas estáticas) */}
-        <MethodSection onOpenICP={handleOpenICP} />
+        {/* 5. O Método (4 Passos com acordeom e mecanismos) */}
+        <MethodSection />
 
-        {/* 5. Para quem é a Avance+? (Perfil de cliente) */}
-        <FitSection onOpenICP={handleOpenICP} />
+        {/* 6. Como Funciona na Prática (Processo em semanas) */}
+        <ProcessSection />
 
-        {/* 6. O Diagnóstico (O primeiro passo é sem risco) */}
-        <DiagnosticOverviewSection onOpenICP={handleOpenICP} />
+        {/* 7. Para Quem É / Não É */}
+        <FitSection />
 
-        {/* 7. Prova (Cards de Cases de Negócio Nomeados) */}
-        <CasesSection onOpenICP={handleOpenICP} />
+        {/* 8. Diagnóstico Estratégico (Formulário completo com envio para Sheets + CRM + WhatsApp) */}
+        <DiagnosticFormSection />
 
-        {/* 8. Nova Seção: Consultoria de Imagem (Diferencial Avance+ antes dos Planos) */}
-        <ImageConsultingSection onOpenICP={handleOpenICP} />
-
-        {/* 9. Planos (Base, Autoridade, Escala - com destaque nos botões de entregáveis) */}
-        <PlansSection onOpenICP={handleOpenICP} />
-
-        {/* 10. Quem Conduz (João Paulo e Isabela Laud) */}
-        <FoundersSection onOpenICP={handleOpenICP} />
-
-        {/* 11. FAQ (Perguntas Frequentes Ampliada) */}
-        <FAQSection onOpenICP={handleOpenICP} />
-
-        {/* 12. Seção Aprender / Conteúdo (Posicionada após os CTAs comerciais) */}
-        <LearnSection />
+        {/* 9. Quem Está por Trás da Avance+ (Isabela Laud & João Paulo) */}
+        <FoundersSection />
       </main>
 
-      {/* 13. Footer com Link Discreto para o CRM */}
+      {/* 10. Rodapé com Monograma e Acesso ao Painel CRM */}
       <Footer onOpenCRM={handleOpenCRM} />
 
-      {/* 14. Barra Fixa de CTA no Rodapé Mobile */}
-      <MobileStickyCTA onOpenICP={handleOpenICP} />
+      {/* 11. Barra Fixa no Rodapé */}
+      <StickyBottomBar />
 
-      {/* 15. Formulário de Diagnóstico 3 Etapas (Modal) */}
+      {/* 12. Modal Diagnóstico Rápido Alternativo */}
       <ICPModal
         isOpen={icpModalOpen}
         onClose={handleCloseICP}
         whatsappNumber={whatsappNumber}
       />
 
-      {/* 16. Painel Interno CRM Admin com Senha */}
+      {/* 13. Painel Interno CRM Admin com Senha e Sincronização */}
       <AdminCRMModal
         isOpen={crmModalOpen}
         onClose={handleCloseCRM}

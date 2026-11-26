@@ -1,151 +1,233 @@
 import React, { useState } from 'react';
-import { Award, Quote, Eye, X, CheckCircle2 } from 'lucide-react';
+import { Eye, X } from 'lucide-react';
 import { siteConfig } from '../config/siteConfig';
-import depoimento1 from '../assets/depoimento-converte+.webp';
-import depoimento2 from '../assets/depoimento2-converte+.webp';
+
+// Import assets
+import madreAntes from '../assets/madre-reina-antes.jpg';
+import madreDepois from '../assets/madre-reina-depois.jpg';
+import brincotecaAntes from '../assets/brincoteca-antes.jpg';
+import brincotecaDepois from '../assets/brincoteca-depois.jpg';
+import celiaPrint from '../assets/depoimento-converte+.webp';
 
 const imageMap = {
-  'depoimento-converte+.webp': depoimento1,
-  'depoimento2-converte+.webp': depoimento2
+  'madre-reina-antes.jpg': madreAntes,
+  'madre-reina-depois.jpg': madreDepois,
+  'brincoteca-antes.jpg': brincotecaAntes,
+  'brincoteca-depois.jpg': brincotecaDepois,
+  'depoimento-converte+.webp': celiaPrint
 };
 
-export default function CasesSection({ onOpenICP }) {
+export default function CasesSection() {
   const cases = siteConfig.cases || [];
-  const [selectedImage, setSelectedImage] = useState(null);
+  const [activeTabIdx, setActiveTabIdx] = useState(0);
+  const [selectedZoomImg, setSelectedZoomImg] = useState(null);
+
+  const curCase = cases[activeTabIdx] || cases[0];
+  const imgA = imageMap[curCase.imgA];
+  const imgD = imageMap[curCase.imgD];
 
   return (
-    <section id="cases" className="py-20 sm:py-28 relative bg-[#111216] overflow-hidden border-t border-white/5">
+    <section id="resultados" className="relative bg-[#0B1426] border-y border-[#141E33] py-16 sm:py-24 lg:py-28 overflow-hidden">
       
-      {/* Subtle Background Glow */}
-      <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-[35rem] h-[35rem] bg-orange-500/10 rounded-full blur-[160px] pointer-events-none" />
+      {/* Background Glow */}
+      <div 
+        aria-hidden="true" 
+        className="absolute -left-[12%] top-[120px] w-[760px] h-[600px] bg-[radial-gradient(closest-side,rgba(70,110,200,0.18),rgba(70,110,200,0)_72%)] pointer-events-none" 
+      />
 
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-12">
+      <div className="relative max-w-[1040px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-9 sm:gap-11">
         
         {/* Section Header */}
-        <div className="text-center space-y-3 max-w-3xl mx-auto">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-400 text-xs font-bold uppercase tracking-wider">
-            <Award className="w-4 h-4 text-orange-500" />
-            <span>Resultados de Negócio</span>
-          </div>
-
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
-            Casos reais construídos com <br />
-            <span className="text-[#ff5823]">base sólida e tráfego qualificado.</span>
+        <div className="flex flex-col gap-3.5 max-w-[680px]">
+          <span className="text-xs sm:text-[13px] font-semibold tracking-[0.14em] uppercase text-[#FF5823]">
+            Resultados do método
+          </span>
+          <h2 className="text-2xl sm:text-4xl lg:text-[44px] font-bold tracking-tight text-white leading-tight">
+            O que muda quando sua marca aplica o método <span className="text-[#FF5823]">Autoridade Antes do Tráfego?</span>
           </h2>
-          <p className="text-xs sm:text-sm text-gray-300">
-            Veja os prints e depoimentos reais dos nossos clientes.
+          <p className="text-sm sm:text-base text-[#A3ABBD]">
+            Escolha o nicho e veja o antes e depois de quem aplicou o método.
           </p>
         </div>
 
-        {/* Flexible Cases Grid */}
-        <div className={`grid gap-8 ${cases.length === 1 ? 'max-w-2xl mx-auto grid-cols-1' : 'grid-cols-1 md:grid-cols-2'}`}>
-          {cases.map((cs, idx) => {
-            const imgSrc = imageMap[cs.image] || (idx === 0 ? depoimento1 : depoimento2);
-
+        {/* Tab Buttons */}
+        <div className="flex flex-wrap items-center gap-2.5 sm:gap-3" role="tablist">
+          <span className="text-xs sm:text-sm text-[#7C869C] mr-1 hidden sm:inline">
+            Cases por segmento:
+          </span>
+          {cases.map((c, idx) => {
+            const isSelected = activeTabIdx === idx;
             return (
-              <div
-                key={idx}
-                className="glass-panel p-6 sm:p-8 rounded-3xl border border-white/10 bg-[#171920]/90 hover:border-orange-500/40 transition-all duration-300 space-y-6 flex flex-col justify-between shadow-xl relative overflow-hidden group"
+              <button
+                key={c.id}
+                type="button"
+                role="tab"
+                aria-selected={isSelected}
+                onClick={() => setActiveTabIdx(idx)}
+                className={`min-h-[42px] px-5 rounded-full font-medium text-xs sm:text-sm transition-all cursor-pointer ${
+                  isSelected
+                    ? 'bg-white text-[#0B1426] font-semibold shadow-md border border-white'
+                    : 'bg-transparent border border-[#2A3A60] text-[#C9CDD6] hover:text-white hover:border-white/30'
+                }`}
               >
-                {/* Corner Glow Accent */}
-                <div className="absolute top-0 right-0 w-28 h-28 bg-orange-500/10 rounded-full blur-xl group-hover:bg-orange-500/20 transition-colors pointer-events-none" />
-
-                <div className="space-y-5">
-                  
-                  {/* Header: Segment, Location & Period */}
-                  <div className="flex items-center justify-between pb-3 border-b border-white/10 text-xs">
-                    <div className="flex items-center gap-2 text-white font-bold">
-                      <span className="w-2.5 h-2.5 rounded-full bg-[#ff5823]" />
-                      <span>{cs.client}</span>
-                      <span className="text-gray-400 font-normal">({cs.location})</span>
-                    </div>
-                    <span className="text-gray-400 text-[11px] font-mono">{cs.period}</span>
-                  </div>
-
-                  {/* Situation Before */}
-                  <div className="space-y-1">
-                    <span className="text-[10px] font-bold text-gray-400 uppercase tracking-wider block font-mono">
-                      Cenário Anterior
-                    </span>
-                    <p className="text-xs sm:text-sm text-gray-300 leading-relaxed">
-                      {cs.before}
-                    </p>
-                  </div>
-
-                  {/* Result with Business Metric */}
-                  <div className="p-4 rounded-2xl bg-orange-500/10 border border-orange-500/20 space-y-1">
-                    <span className="text-[10px] font-bold text-orange-400 uppercase tracking-wider block font-mono">
-                      Resultado Obtido
-                    </span>
-                    <p className="text-xs sm:text-sm text-white font-bold leading-relaxed">
-                      {cs.result}
-                    </p>
-                  </div>
-
-                  {/* Print Depoimento Real Preview */}
-                  {imgSrc && (
-                    <div className="space-y-2 pt-1">
-                      <div className="flex items-center justify-between">
-                        <span className="text-[10px] font-bold text-emerald-400 uppercase tracking-wider font-mono flex items-center gap-1.5">
-                          <CheckCircle2 className="w-3.5 h-3.5" />
-                          <span>Print do Depoimento Real</span>
-                        </span>
-                        <span className="text-[10px] text-gray-400">Clique para ampliar</span>
-                      </div>
-
-                      <div 
-                        onClick={() => setSelectedImage(imgSrc)}
-                        className="relative rounded-2xl overflow-hidden border border-white/15 bg-black/40 group/img cursor-pointer max-h-56 flex items-center justify-center"
-                      >
-                        <img 
-                          src={imgSrc} 
-                          alt={`Print depoimento real - ${cs.client}`}
-                          className="w-full h-auto object-cover opacity-90 group-hover/img:opacity-100 group-hover/img:scale-105 transition-all duration-300"
-                        />
-                        <div className="absolute inset-0 bg-black/30 group-hover/img:bg-black/10 transition-colors flex items-center justify-center">
-                          <div className="px-3 py-1.5 rounded-full bg-black/70 border border-white/20 text-white text-xs font-bold flex items-center gap-1.5 shadow-lg group-hover/img:scale-110 transition-transform">
-                            <Eye className="w-3.5 h-3.5 text-[#ff5823]" />
-                            <span>Ver print original</span>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  )}
-
-                  {/* Testimonial Quote */}
-                  <div className="pt-2 text-xs italic text-gray-300 flex items-start gap-2">
-                    <Quote className="w-4 h-4 text-[#ff5823] shrink-0 mt-0.5" />
-                    <div>
-                      <span>"{cs.quote}"</span>
-                      <strong className="block text-white not-italic font-semibold mt-1">— {cs.author}</strong>
-                    </div>
-                  </div>
-
-                </div>
-
-              </div>
+                {c.tab}
+              </button>
             );
           })}
         </div>
 
+        {/* Current Case Details */}
+        <div className="flex flex-col gap-6" role="tabpanel">
+          
+          {/* Before & After Images Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            
+            {/* Antes */}
+            <div className="flex flex-col gap-2">
+              <span className="text-xs font-semibold tracking-[0.14em] uppercase text-[#A3ABBD]">
+                {curCase.labelA}
+              </span>
+              <div 
+                onClick={() => imgA && setSelectedZoomImg(imgA)}
+                className="relative rounded-2xl overflow-hidden border border-dashed border-[#2A3A60] bg-[#0A1222] group cursor-pointer aspect-[16/9] flex items-center justify-center"
+              >
+                {imgA ? (
+                  <>
+                    <img 
+                      src={imgA} 
+                      alt={curCase.imgAAlt} 
+                      className="w-full h-full object-cover object-top opacity-90 group-hover:opacity-100 transition-opacity"
+                    />
+                    <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent flex items-center justify-center transition-colors">
+                      <div className="px-3 py-1.5 rounded-full bg-black/70 text-white text-xs font-medium flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <Eye className="w-3.5 h-3.5 text-[#FF5823]" />
+                        <span>Ver ampliado</span>
+                      </div>
+                    </div>
+                  </>
+                ) : (
+                  <div className="p-4 text-center text-xs text-[#7C869C]">
+                    [PRINT ANTES · {curCase.name}]
+                  </div>
+                )}
+              </div>
+            </div>
+
+            {/* Depois */}
+            <div className="flex flex-col gap-2">
+              <span className="text-xs font-semibold tracking-[0.14em] uppercase text-[#FF5823]">
+                {curCase.labelD}
+              </span>
+              <div 
+                onClick={() => imgD && setSelectedZoomImg(imgD)}
+                className="relative rounded-2xl overflow-hidden border-[1.5px] border-[#FF5823] bg-[#0A1222] shadow-[0_0_50px_-15px_rgba(255,88,35,0.45)] group cursor-pointer aspect-[16/9] flex items-center justify-center"
+              >
+                {imgD ? (
+                  <>
+                    <img 
+                      src={imgD} 
+                      alt={curCase.imgDAlt} 
+                      className="w-full h-full object-cover object-top"
+                    />
+                    <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent flex items-center justify-center transition-colors">
+                      <div className="px-3 py-1.5 rounded-full bg-black/75 text-white text-xs font-bold flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <Eye className="w-3.5 h-3.5 text-[#FF5823]" />
+                        <span>Ver ampliado</span>
+                      </div>
+                    </div>
+                  </>
+                ) : (
+                  <div className="p-4 text-center text-xs text-[#7C869C]">
+                    [PRINT DEPOIS · {curCase.name}]
+                  </div>
+                )}
+              </div>
+            </div>
+
+          </div>
+
+          {/* Big Highlight Box */}
+          <div className="flex flex-wrap items-center gap-4 sm:gap-8 rounded-2xl p-5 sm:p-7 bg-gradient-to-b from-[#121D36] to-[#0B1426] border border-[#22304F]">
+            <div className="flex flex-col gap-1 min-w-[140px]">
+              <span className="text-xs tracking-[0.14em] uppercase text-[#7C869C]">
+                {curCase.segment}
+              </span>
+              <span className="font-bold text-xl sm:text-2xl text-white tracking-tight">
+                {curCase.name}
+              </span>
+            </div>
+
+            <div className="text-4xl sm:text-6xl font-bold tracking-tight text-[#FF5823] leading-none">
+              {curCase.big}
+            </div>
+
+            <p className="flex-1 min-w-[260px] text-sm sm:text-base text-[#C9CDD6] leading-relaxed">
+              {curCase.bigLabel}
+            </p>
+          </div>
+
+          {/* 3 Analysis Summary Cards */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div className="rounded-2xl p-5 sm:p-6 bg-[#0C1424] border border-[#1A2540] flex flex-col gap-2">
+              <span className="text-xs tracking-[0.14em] uppercase text-[#7C869C] font-semibold">
+                Antes
+              </span>
+              <p className="text-sm text-[#C9CDD6] leading-relaxed">
+                {curCase.before}
+              </p>
+            </div>
+
+            <div className="rounded-2xl p-5 sm:p-6 bg-[#0C1424] border border-[#1A2540] flex flex-col gap-2">
+              <span className="text-xs tracking-[0.14em] uppercase text-[#7C869C] font-semibold">
+                O que fizemos
+              </span>
+              <p className="text-sm text-[#C9CDD6] leading-relaxed">
+                {curCase.did}
+              </p>
+            </div>
+
+            <div className="rounded-2xl p-5 sm:p-6 bg-[#0C1424] border border-[#3A2A26] flex flex-col gap-2">
+              <span className="text-xs tracking-[0.14em] uppercase text-[#FF5823] font-semibold">
+                O que isso ensina
+              </span>
+              <p className="text-sm text-[#C9CDD6] leading-relaxed">
+                {curCase.lesson}
+              </p>
+            </div>
+          </div>
+
+          {/* Trust Footer */}
+          <div className="flex flex-wrap items-center gap-3 sm:gap-6 pt-4 border-t border-[#22304F] text-xs sm:text-sm text-[#7C869C]">
+            <span className="tracking-[0.12em] uppercase font-semibold">
+              Marcas que aplicaram o método:
+            </span>
+            <span className="font-semibold text-[#A3ABBD]">Madre Reina</span>
+            <span>·</span>
+            <span className="font-semibold text-[#A3ABBD]">Brincoteca</span>
+            <span>·</span>
+            <span className="font-semibold text-[#A3ABBD]">Clínica Dra. Célia</span>
+          </div>
+
+        </div>
+
       </div>
 
-      {/* Modal Zoom Viewer for Real Testimonial Screenshots */}
-      {selectedImage && (
+      {/* Lightbox Zoom Modal */}
+      {selectedZoomImg && (
         <div 
           className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/90 backdrop-blur-md animate-in fade-in duration-200"
-          onClick={() => setSelectedImage(null)}
+          onClick={() => setSelectedZoomImg(null)}
         >
-          <div className="relative max-w-4xl max-h-[90vh] overflow-auto rounded-2xl border border-white/20 bg-[#171920] p-2 shadow-2xl">
+          <div className="relative max-w-4xl max-h-[92vh] overflow-auto rounded-2xl border border-white/20 bg-[#171920] p-2 shadow-2xl">
             <button
-              onClick={() => setSelectedImage(null)}
-              className="absolute top-4 right-4 z-10 p-2.5 rounded-full bg-black/80 hover:bg-black text-white transition-colors border border-white/20 cursor-pointer"
+              onClick={() => setSelectedZoomImg(null)}
+              className="absolute top-4 right-4 z-10 p-2 rounded-full bg-black/80 hover:bg-black text-white border border-white/20 cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
             <img 
-              src={selectedImage} 
-              alt="Print do Depoimento Real Ampliado" 
+              src={selectedZoomImg} 
+              alt="Print Ampliado" 
               className="w-full h-auto rounded-xl object-contain max-h-[85vh]"
             />
           </div>

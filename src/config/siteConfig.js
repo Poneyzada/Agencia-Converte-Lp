@@ -1,311 +1,224 @@
 export const siteConfig = {
   name: "Avance+",
-  tagline: "Agência de Tráfego Pago e Branding",
-  description: "Clientes chegando todos os dias sem depender de indicação. Estruturamos sua presença digital e executamos tráfego de alta conversão.",
-  whatsappNumber: "5521973403029", // Official Avance+ WhatsApp Phone Number (+55 21 97340-3029)
-  googleSheetWebhookUrl: "https://script.google.com/macros/s/AKfycbxyE0PbIuvfRPeGqVkTVZl_uo84mUcj0a0SyvQBA5DlRdTnkKx7w9JSb1XCVp72FlhZ/exec", // URL do Webhook do Google Apps Script da Avance+
-  
-  // Faixa de Prova (Colada ao Hero)
-  proofBadges: [
-    { title: "Contas 100% no seu nome", subtitle: "Acessos e dados totalmente seus" },
-    { title: "Sem contrato de fidelidade", subtitle: "Parceria mantida por resultado" },
-    { title: "Poucos clientes por vez", subtitle: "Atendimento direto com fundadores" },
-    { title: "Google & Meta Ads", subtitle: "Estratégia multicanal validada" }
-  ],
+  tagline: "Autoridade Antes do Tráfego",
+  description: "Marketing para marcas de moda e negócios que vendem pelo desejo. Estruturação de posicionamento, comunicação estratégica e tráfego pago de alta conversão.",
+  whatsappNumber: "5521973403029", // Official Avance+ WhatsApp (+55 21 97340-3029)
+  googleSheetWebhookUrl: "https://script.google.com/macros/s/AKfycbxyE0PbIuvfRPeGqVkTVZl_uo84mUcj0a0SyvQBA5DlRdTnkKx7w9JSb1XCVp72FlhZ/exec",
 
-  // 4 Pilares do Método Avance+ (Autoridade antes do tráfego)
-  methodThesis: "A maioria das agências começa gastando seu dinheiro em anúncio. A gente arruma a base primeiro — posicionamento, comunicação e presença — porque anúncio em cima de base fraca queima verba. Quando o tráfego entra, ele encontra uma marca pronta para converter.",
-  pillars: [
-    {
-      step: "01",
-      title: "Base e presença",
-      subtitle: "A base, antes do anúncio",
-      description: "Arrumamos sua presença digital completa — perfil, bio, links, visual e páginas de contato. Assim, cada real investido volta em cliente, não em curtida.",
-      bullets: [
-        "Perfil e bio ajustados para conversão imediata",
-        "Página de venda rápida focada em contato"
-      ]
-    },
-    {
-      step: "02",
-      title: "Público no alvo certo",
-      subtitle: "NA FRENTE DE QUEM TEM INTENÇÃO DE COMPRA",
-      description: "Colocamos sua marca na frente de quem tem alta intenção de compra. Transforma o 'boca a boca' casual em um fluxo constante de novos contatos.",
-      bullets: [
-        "Meta Ads & Google Ads configurados no alvo",
-        "Direcionamento direto para WhatsApp e site"
-      ]
-    },
-    {
-      step: "03",
-      title: "Anúncio que converte",
-      subtitle: "CRIATIVO QUE PRENDE E VENDE",
-      description: "Comunicação estratégica, roteiros e criativos profissionais que prendem a atenção nos primeiros segundos e transformam visualização em contato — com a sua marca posicionada como referência no setor.",
-      bullets: [
-        "Roteiros e criativos que prendem a atenção",
-        "Ajuste visual e tom de voz que convencem"
-      ]
-    },
-    {
-      step: "04",
-      title: "Escala com previsibilidade",
-      subtitle: "Aceleração com inteligência",
-      description: "Com a base validada, aceleramos o investimento com inteligência: novos públicos, retargeting e expansão de canais com segurança.",
-      bullets: [
-        "Ampliação de verba com controle de ROI",
-        "Novos canais e públicos semelhantes"
-      ]
-    }
-  ],
-
-  // Para quem é / Para quem NÃO é
-  fitComparison: {
-    forYou: [
-      "Você já tem um bom produto ou serviço e clientes satisfeitos",
-      "Você quer parar de torcer por indicações e ter previsibilidade",
-      "Você entende que tráfego exige base bem feita e 90 dias de consolidação",
-      "Você valoriza atendimento próximo direto com os fundadores"
-    ],
-    notForYou: [
-      "Você espera resultados mágicos da noite para o dia sem validação",
-      "Você só quer alguém para postar conteúdo solto sem estratégia comercial",
-      "Você não tem estrutura ou tempo para atender novos contatos no WhatsApp"
-    ],
-    notice: "Priorizamos qualidade e acompanhamento próximo com limite rígido de clientes por mês."
+  // Top Announcement Bar
+  topNotice: {
+    text: "Atendemos poucas marcas por vez · Agenda de diagnósticos aberta",
+    cta: "Garantir horário",
+    href: "#diagnostico"
   },
 
-  // Seção Diagnóstico (4 itens)
-  diagnosticPoints: [
-    {
-      title: "5 perguntas, 20 minutos.",
-      desc: "No WhatsApp ou em chamada rápida, exatamente como você preferir."
-    },
-    {
-      title: "A gente analisa antes de falar com você.",
-      desc: "Sua presença digital, seus concorrentes e de onde vêm seus clientes hoje."
-    },
-    {
-      title: "Você recebe o mapa.",
-      desc: "Onde está o gargalo, o que priorizar e uma estimativa do que dá para melhorar em 90 dias."
-    },
-    {
-      title: "Quem atende é fundador.",
-      desc: "Não é SDR, não é atendente, não é robô. Atendimento direto com quem executa."
-    }
-  ],
+  // Hero Section
+  hero: {
+    kicker: "Marketing para marcas de moda e negócios que vendem pelo desejo",
+    headlinePre: "Antes de investir em anúncio, a gente faz a sua marca ",
+    headlineAccent: "valer o clique",
+    headlinePost: ".",
+    description: "A gente estrutura o posicionamento da sua marca, cria desejo pelas suas peças com cenário, styling e storytelling e testa qual argumento convence de verdade a sua cliente, com anúncios que acompanham cada momento da jornada: descoberta, consideração e compra.",
+    highlightBadge: "Madre Reina: de R$ 540 mil para R$ 930 mil em faturamento em um mês",
+    ctaText: "Quero meu diagnóstico",
+    guaranteeText: "Direto com os fundadores · Resposta em até 24h"
+  },
 
-  // Cases de Sucesso Reais (100% fiéis aos prints dos depoimentos)
+  // Cases de Sucesso Interativos (G4 Estrutura)
   cases: [
     {
-      client: "Clínica de Estética & Saúde",
-      location: "São Paulo · SP",
-      period: "Resultado em 30 dias",
-      before: "Orçamentos altos em meses anteriores e falta de previsibilidade nos fechamentos.",
-      result: "81 procedimentos fechados no mês com retorno de R$ 103.723,00 (investimento mantido em R$ 3.520,00).",
-      quote: "Já fechamos 81 procedimentos esse mês! Tivemos o retorno de R$ 103.723,00. Não estamos acreditando nesse resultado!",
-      author: "Dra. Célia & Equipe",
-      image: "depoimento-converte+.webp"
+      id: "moda",
+      tab: "Moda",
+      segment: "Moda",
+      name: "Madre Reina",
+      big: "+72%",
+      bigLabel: "de faturamento em um mês: de R$ 540 mil em abril para R$ 930 mil em maio de 2026, com os clientes ativos passando de 2.946 para 5.842.",
+      hasImg: true,
+      imgA: "madre-reina-antes.jpg",
+      imgAAlt: "Painel comercial da Madre Reina em abril de 2026",
+      imgD: "madre-reina-depois.jpg",
+      imgDAlt: "Painel comercial da Madre Reina em maio de 2026",
+      labelA: "Antes · abril 2026",
+      labelD: "Depois · maio 2026",
+      before: "A operação já rodava, com site, time comercial e WhatsApp funcionando.",
+      did: "Abrimos novos públicos e trocamos os objetivos das campanhas, sem mexer no que já dava certo na operação.",
+      lesson: "Nem sempre é preciso começar do zero: às vezes o crescimento está em quem ainda não viu a marca."
     },
     {
-      client: "E-commerce",
-      location: "Interior de SP",
-      period: "30 dias de projeto",
-      before: "Insegurança com gestores anteriores e gargalos não identificados no time de vendas.",
-      result: "R$ 139.000,00 faturados em 30 dias a partir da estruturação de tráfego e alinhamento comercial.",
-      quote: "Conseguimos faturar 139mil em 30 dias e foi um resultado que eu nunca tive no mês. O seu maior diferencial!",
-      author: "Cliente E-commerce",
-      image: "depoimento2-converte+.webp"
+      id: "ecommerce",
+      tab: "E-commerce",
+      segment: "E-commerce de brinquedos",
+      name: "Brincoteca",
+      big: "+92,8%",
+      bigLabel: "de faturamento em um mês: de R$ 72 mil em fevereiro para R$ 139 mil em março de 2026, com 79% mais pedidos e 71,6% mais clientes.",
+      hasImg: true,
+      imgA: "brincoteca-antes.jpg",
+      imgAAlt: "Painel da Brincoteca em fevereiro de 2026",
+      imgD: "brincoteca-depois.jpg",
+      imgDAlt: "Painel da Brincoteca em março de 2026",
+      labelA: "Antes · fevereiro 2026",
+      labelD: "Depois · março 2026",
+      before: "Insegurança depois de gestores anteriores e gargalos que ninguém tinha identificado no time de vendas.",
+      did: "Escolhemos poucos produtos pela venda, margem e recompra, criamos ganchos fortes e alinhamos o comercial.",
+      lesson: "Concentrar a verba no que dá lucro rende mais do que anunciar a loja inteira."
+    },
+    {
+      id: "saude",
+      tab: "Saúde e estética",
+      segment: "Clínica de estética · São Paulo",
+      name: "Clínica da Dra. Célia",
+      big: "81",
+      bigLabel: "procedimentos fechados em 30 dias, com retorno de R$ 103.723 e investimento mantido em R$ 3.520.",
+      hasImg: true,
+      imgA: "depoimento-converte+.webp",
+      imgAAlt: "Comprovante de resultados Clínica Dra. Célia",
+      imgD: "depoimento-converte+.webp",
+      imgDAlt: "Comprovante de resultados Clínica Dra. Célia",
+      labelA: "Antes",
+      labelD: "Resultado Real em 30 dias",
+      before: "Orçamentos altos nos meses anteriores e nenhuma previsibilidade nos fechamentos.",
+      did: "Estruturamos o tráfego para levar as pessoas certas ao atendimento, com o investimento mantido em R$ 3.520.",
+      lesson: "Com a base certa, o mesmo investimento passa a trazer um retorno muito maior."
     }
   ],
 
-  // Seção Nova: Consultoria de Imagem
-  imageConsulting: {
-    kicker: "DIFERENCIAL AVANCE+",
-    title: "A sua marca vende mais quando você aparece.",
-    description: "Anúncio com rosto converte mais do que anúncio genérico — mas a maioria dos profissionais trava na hora de gravar. Por isso a consultoria de imagem faz parte do processo: a gente prepara você para aparecer com segurança e naturalidade nos anúncios da sua marca.",
-    pillars: [
-      {
-        title: "Direção de imagem",
-        desc: "Definição de visual, postura e enquadramento coerentes com o posicionamento da marca."
-      },
-      {
-        title: "Preparação para a câmera",
-        desc: "Roteiro na mão, orientação de fala e ritmo. Você não improvisa e não trava."
-      },
-      {
-        title: "Produção dos criativos",
-        desc: "Gravação orientada e edição pronta para rodar em Meta Ads e Google Ads."
-      }
+  // 4 Pilares do Método Autoridade Antes do Tráfego
+  methodSteps: [
+    {
+      num: "01",
+      name: "Base",
+      question: "Sua marca transmite a confiança necessária para ser escolhida?",
+      items: [
+        "Análise do posicionamento e da proposta de valor da marca.",
+        "Avaliação da coerência entre identidade visual, comunicação e posicionamento.",
+        "Análise da presença digital, incluindo redes sociais, links, site e WhatsApp.",
+        "Identificação de inconsistências que possam comprometer a percepção de valor e confiança.",
+        "Avaliação da jornada de atendimento, abordagem comercial e tratamento de objeções."
+      ],
+      goal: "Construir uma base coerente e transmitir a confiança necessária para que a marca seja considerada e escolhida."
+    },
+    {
+      num: "02",
+      name: "Desejo",
+      question: "Sua comunicação desperta vontade de comprar?",
+      items: [
+        "Direção criativa para anúncios, considerando cenários, ambientação, styling, cores e elementos visuais.",
+        "Definição da linguagem audiovisual e dos formatos de conteúdo.",
+        "Desenvolvimento de roteiros e orientações para produção dos criativos.",
+        "Construção de diferentes argumentos de venda e ângulos de comunicação.",
+        "Exploração de abordagens que valorizem os diferenciais e despertem o desejo pelo produto ou serviço."
+      ],
+      goal: "Transformar a comunicação em um instrumento de desejo, fazendo com que a marca não apenas apareça, mas desperte interesse e intenção de compra."
+    },
+    {
+      num: "03",
+      name: "Aquisição",
+      question: "A mensagem certa, para a pessoa certa, no momento certo.",
+      items: [
+        "Estruturação de campanhas de acordo com a jornada de compra.",
+        "Organização das estratégias para as etapas de descoberta, consideração e decisão.",
+        "Definição de públicos e segmentações.",
+        "Testes de criativos, mensagens, ofertas e abordagens.",
+        "Análise de indicadores para identificar oportunidades e melhorar a eficiência da aquisição."
+      ],
+      goal: "Conectar a comunicação construída à estratégia de mídia, atraindo pessoas com potencial de se tornarem clientes."
+    },
+    {
+      num: "04",
+      name: "Escala",
+      question: "Crescer com inteligência, não apenas investir mais.",
+      items: [
+        "Análise dos dados e resultados acumulados das campanhas.",
+        "Identificação dos criativos, argumentos e públicos com melhor desempenho.",
+        "Otimização das campanhas e redistribuição estratégica do orçamento.",
+        "Ampliação dos investimentos nas estratégias que demonstram resultados.",
+        "Acompanhamento contínuo para identificar novas oportunidades de crescimento."
+      ],
+      goal: "Transformar os dados em decisões estratégicas, ampliando o que funciona e buscando crescimento consistente."
+    }
+  ],
+
+  // Processo (Cronograma em Fases)
+  processPhases: [
+    {
+      when: "Semana 01–02",
+      title: "Diagnóstico e dossiê estratégico",
+      short: "Entendemos a fundo o seu negócio, seus diferenciais, público e objetivos.",
+      items: [
+        "Até duas reuniões online e uma entrevista aprofundada",
+        "Dossiê estratégico completo da marca",
+        "Análise da presença digital",
+        "Identificação de inconsistências",
+        "Recomendações para fortalecer e preparar a marca"
+      ]
+    },
+    {
+      when: "Semana 03–04",
+      title: "Direção de comunicação, criativa e organização",
+      short: "Criamos a direção de comunicação da sua marca e dos seus produtos.",
+      items: [
+        "Ambiente exclusivo no Notion com tudo organizado",
+        "Pilares de conteúdo e linhas editoriais",
+        "Ganchos e argumentos de comunicação e venda",
+        "Ideias de quadros e conteúdos rápidos",
+        "Roteiros prontos para gravação",
+        "Storyboards com cenas e falas",
+        "Referências de enquadramento e edição"
+      ]
+    },
+    {
+      when: "Semana 04–05",
+      title: "Campanhas no ar",
+      short: "Estruturamos e ativamos as campanhas conforme a jornada de compra.",
+      items: [
+        "Campanhas estruturadas e ativadas",
+        "Anúncios organizados conforme a jornada de compra",
+        "Acompanhamento dos primeiros indicadores"
+      ]
+    },
+    {
+      when: "Contínuo",
+      title: "Otimização e escala",
+      short: "Acompanhamos, otimizamos e ampliamos o que funciona.",
+      items: [
+        "Reuniões estratégicas quinzenais",
+        "Resultados apresentados de forma clara",
+        "Análise de oportunidades e definição de próximos passos",
+        "Otimização contínua das campanhas"
+      ]
+    }
+  ],
+
+  // Para Quem É / Não É
+  fitComparison: {
+    forYou: [
+      "Querem profissionalizar seu posicionamento e sua comunicação.",
+      "Precisam atrair clientes com mais estratégia e previsibilidade.",
+      "Estão dispostas a investir em conteúdo, estrutura e aquisição.",
+      "Buscam crescimento sustentável, com decisões orientadas por dados.",
+      "Entendem que marketing é uma construção conjunta entre marca e agência."
+    ],
+    notForYou: [
+      "Procura apenas impulsionar publicações sem estratégia.",
+      "Espera resultados imediatos sem participar da construção.",
+      "Não está disposto a investir na estrutura e na comunicação do negócio.",
+      "Busca terceirizar toda a responsabilidade pelo marketing sem envolvimento no processo."
     ]
   },
 
-  // Planos (Sem preço, alinhados ao método)
-  plans: [
-    {
-      id: "base",
-      title: "Base",
-      tagline: "Os primeiros passos da previsibilidade",
-      idealFor: "Para você que já vende, mas só por indicação.",
-      milestone: "Os primeiros contatos chegando de forma previsível.",
-      popular: false,
-      badgeText: "Início Rápido",
-      categories: [
-        {
-          name: "Base e presença",
-          items: [
-            "Organização da sua presença digital",
-            "Página de venda focada em contato",
-            "Configuração inicial dos anúncios e medição"
-          ]
-        },
-        {
-          name: "Anúncios",
-          items: [
-            "Anúncios em 2 canais (ex.: Meta Ads e Google Ads)",
-            "Criação de imagens e textos de anúncio"
-          ]
-        },
-        {
-          name: "Acompanhamento",
-          items: [
-            "Painel mensal de resultados",
-            "Acompanhamento direto via WhatsApp"
-          ]
-        }
-      ]
-    },
-    {
-      id: "autoridade",
-      title: "Autoridade",
-      tagline: "Previsibilidade + autoridade de marca",
-      idealFor: "Para você que quer previsibilidade e virar referência.",
-      milestone: "Contatos previsíveis todo mês + marca forte.",
-      popular: true,
-      badgeText: "Mais Escolhido",
-      categories: [
-        {
-          name: "Base e marca",
-          items: [
-            "Tudo do plano Base",
-            "Ajuste da identidade visual e comunicação",
-            "Direção de conteúdo, foto e vídeo",
-            "Consultoria de imagem para gravação dos anúncios"
-          ]
-        },
-        {
-          name: "Anúncios",
-          items: [
-            "Anúncios em até 4 canais",
-            "Mais versões de imagens, textos e vídeos para teste",
-            "Medição completa de resultados ponta a ponta"
-          ]
-        },
-        {
-          name: "Conversão & Suporte",
-          items: [
-            "Páginas de venda extras conforme necessidade",
-            "Organização dos contatos que chegam (CRM simples)",
-            "Reuniões quinzenais com responsável dedicado"
-          ]
-        }
-      ]
-    },
-    {
-      id: "escala",
-      title: "Escala",
-      tagline: "Previsibilidade em escala com segurança",
-      idealFor: "Para você que já tem demanda e quer acelerar com estrutura.",
-      milestone: "Previsibilidade em escala com projeção de receita.",
-      popular: false,
-      badgeText: "Alta Escala",
-      categories: [
-        {
-          name: "Posicionamento Completo",
-          items: [
-            "Tudo do plano Autoridade",
-            "Posicionamento de marca de ponta a ponta",
-            "Diretrizes de marca para todos os canais",
-            "Consultoria de imagem contínua e direção de produção"
-          ]
-        },
-        {
-          name: "Anúncios sem limite",
-          items: [
-            "Anúncios em múltiplos canais sem limite",
-            "Medição avançada e painéis sob medida"
-          ]
-        },
-        {
-          name: "Estratégia & Liderança",
-          items: [
-            "Páginas de venda e funis ilimitados",
-            "Qualificação e filtro de leads antes do WhatsApp",
-            "Reuniões semanais com os fundadores"
-          ]
-        }
-      ]
-    }
-  ],
-
-  // Fundadores (Quem conduz)
+  // Fundadores
   founders: [
     {
-      name: "João Paulo",
-      role: "Co-fundador & Estrategista de Tráfego",
-      bio: "Cuido pessoalmente da arquitetura de tráfego, gestão de campanhas no Meta e Google Ads e acompanhamento de métricas para que cada investimento traga clientes qualificados com previsibilidade.",
-      image: "converte+foto-hero.webp",
-      specialties: ["Gestão de Meta Ads & Google Ads", "Web Analytics & Funis de Conversão"]
-    },
-    {
       name: "Isabela Laud",
-      role: "Co-fundadora & Diretora de Branding",
-      bio: "Estruturo o posicionamento visual, copywriting e roteiros estratégicos da sua marca para garantir que sua empresa transmita autoridade e converta os visitantes em compradores.",
-      image: "converte+isabela.webp",
-      specialties: ["Copywriting & Roteiros de Alta Conversão", "Branding & Consultoria de Imagem"]
-    }
-  ],
-
-  // Seção Aprender (Recursos Gratuitos)
-  learnResources: [
-    {
-      title: "Checklist de Base Digital",
-      desc: "Guia prático em PDF com os 12 pontos essenciais antes de colocar R$ 1 em anúncios."
+      role: "Branding e comunicação",
+      bio: "Posicionamento, copy, roteiros e consultoria de imagem, para a marca criar desejo e testar qual argumento vende mais.",
+      image: "converte+isabela.webp"
     },
     {
-      title: "Newsletter Estratégica",
-      desc: "Análises quinzenais de campanhas reais, testes e táticas de conversão direto no seu e-mail."
-    },
-    {
-      title: "Bastidores no Instagram",
-      desc: "Rotina de otimização de contas, análises de criativos e erros que você deve evitar."
-    }
-  ],
-
-  // FAQs (Com as 3 novas perguntas obrigatórias do briefing)
-  faqs: [
-    {
-      question: "Em quanto tempo eu vejo resultado?",
-      answer: "O processo de estruturação da base e lançamento das primeiras campanhas leva até 7 dias úteis. A partir do momento em que os anúncios vão ao ar, os primeiros contatos já começam a chegar. Trabalhamos com uma janela de 90 dias para consolidar, testar públicos e criar uma rotina de previsibilidade estável."
-    },
-    {
-      question: "Quanto preciso investir em anúncio, além do serviço?",
-      answer: "A verba de anúncios é paga diretamente às plataformas (Meta e Google) e depende do seu momento. Recomendamos a partir de R$ 1.000 a R$ 2.500/mês para início, permitindo testar criativos e gerar volume suficiente de dados para otimização contínua."
-    },
-    {
-      question: "Já tenho alguém cuidando do meu marketing. Faz sentido conversar?",
-      answer: "Sim. Muitas empresas possuem equipe interna ou freelancer focado apenas em postagens orgânicas. A Avance+ atua especificamente na engenharia de tráfego pago, páginas de alta conversão e medição ponta a ponta, podendo complementar ou potencializar o trabalho existente."
-    },
-    {
-      question: "As contas de anúncios e a página ficam no meu nome?",
-      answer: "Sim! 100% de tudo o que criamos (gerenciadores de anúncios, contas, domínios e acessos) pertence à sua empresa. Transparência total e sem dependência forçada."
-    },
-    {
-      question: "Existe contrato de fidelidade longa com multa?",
-      answer: "Não trabalhamos com contratos engessados de longo prazo com multas abusivas. Recomendamos o ciclo de 90 dias para consolidação técnica, mas nossa parceria se mantém unicamente pela geração contínua de valor e clientes reais."
-    },
-    {
-      question: "Como funciona a garantia de atendimento direto com fundadores?",
-      answer: "Para manter a qualidade e o acompanhamento próximo de cada conta, limitamos rigidamente a entrada de novos clientes por mês. Você terá canal direto com os fundadores João Paulo e Isabela Laud."
+      name: "João Paulo",
+      role: "Estratégia de tráfego",
+      bio: "Arquitetura de tráfego no Meta e no Google Ads, funil de campanhas por etapa da jornada e leitura das métricas.",
+      image: "converte+foto-hero.webp"
     }
   ]
 };
