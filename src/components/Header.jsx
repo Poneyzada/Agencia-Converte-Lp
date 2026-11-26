@@ -31,12 +31,13 @@ export default function Header({ onOpenICP }) {
         <a 
           href="#inicio" 
           aria-label="Avance+ início" 
-          className="inline-flex items-center text-white no-underline font-extrabold text-xl sm:text-2xl tracking-wider group"
+          className="inline-flex items-baseline text-white no-underline font-bold text-[21px] sm:text-[23px] tracking-[0.07em] group"
         >
           <svg 
             viewBox="44 30 71 67" 
             aria-hidden="true" 
-            className="w-5 h-5 sm:w-6 sm:h-6 mr-1.5 fill-white group-hover:fill-[#FF5823] transition-colors"
+            style={{ width: '0.78em', height: '0.74em', marginRight: '0.05em' }}
+            className="fill-white group-hover:fill-[#FF5823] transition-colors shrink-0"
           >
             <path d="M78 30H82L115 97H94L70 45Z M65 55L69 57L50 97H44Z" />
           </svg>

@@ -11,11 +11,12 @@ export default function Footer({ onOpenCRM }) {
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-7">
         
         {/* Giant Monogram Typography */}
-        <div className="inline-flex items-baseline font-black text-5xl sm:text-7xl lg:text-[110px] leading-none tracking-tight select-none">
+        <div className="inline-flex items-baseline font-bold text-5xl sm:text-7xl lg:text-[110px] leading-none tracking-[0.04em] select-none">
           <svg 
             viewBox="44 30 71 67" 
             aria-hidden="true" 
-            className="w-10 h-10 sm:w-16 sm:h-16 lg:w-24 lg:h-24 mr-2 sm:mr-3 fill-white"
+            style={{ width: '0.78em', height: '0.74em', marginRight: '0.04em' }}
+            className="fill-white shrink-0"
           >
             <path d="M78 30H82L115 97H94L70 45Z M65 55L69 57L50 97H44Z" />
           </svg>
